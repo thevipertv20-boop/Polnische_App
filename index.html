@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polska Kuchnia</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                🇵🇱 Polska Kuchnia
+            </div>
+            <div>☰</div>
+        </nav>
+        <div class="hero"></div>
+        <div class="restaurant">
+            <div class="restaurant-logo">
+                🥟
+            </div>
+            <h1>Polska Kuchnia</h1>
+            <p>Traditionelle polnische Küche</p>
+            <p>⭐4.8 (328 Bewertungen)</p>
+            <p>🚚 3,90 € • ⏱️ 25-40 Min</p>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="left">
+            <div class="category">
+                <h2>🥟 Pierogi</h2>
+                <div id="pierogi"></div>
+            </div>
+
+
+            <div class="category">
+                <h2>🥩 Hauptgerichte</h2>
+                <div id="mainMeals"></div>
+            </div>
+
+
+            <div class="category">
+                <h2>🥣 Suppen</h2>
+                <div id="soups"></div>
+            </div>
+
+
+            <div class="category">
+                <h2>🍰 Dessert</h2>
+                <div id="desserts"></div>
+            </div>
+        </section>
+
+
+        <aside class="basket">
+            <h2>🛒 Warenkorb</h2>
+            <div id="basketItems"></div>
+            <hr>
+            <p>Lieferung: 3.90 €</p>
+            <h3 id="total">
+                0.00 €
+            </h3>
+            <button onclick="buyNow()">
+                Jetzt bestellen
+            </button>
+        </aside>
+    </main>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
