@@ -4,11 +4,10 @@ padding:0;
 box-sizing:border-box;
 font-family:Arial,sans-serif;
 }
-
 body{
 background:#f5f5f5;
 }
-
+/* ===== NAVBAR ===== */
 nav{
 height:70px;
 padding:0 30px;
@@ -17,143 +16,236 @@ justify-content:space-between;
 align-items:center;
 background:#D4213D;
 color:white;
+position:sticky;
+top:0;
+z-index:100;
 }
-
 .logo{
+display:flex;
+align-items:center;
+gap:10px;
 font-size:28px;
 font-weight:700;
 }
-
+.logo img{
+width:45px;
+height:45px;
+object-fit:contain;
+}
+.menu{
+font-size:28px;
+cursor:pointer;
+}
+/* ===== MAIN ===== */
+main{
+width:100%;
+}
+/* ===== HERO ===== */
 .hero{
-height:300px;
+height:380px;
 background-image:url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
 background-size:cover;
 background-position:center;
+position:relative;
+margin-bottom:120px;
 }
-
+/* ===== RESTAURANT ===== */
 .restaurant{
+width:90%;
+max-width:1000px;
 background:white;
 text-align:center;
-padding:70px 30px 30px;
+padding:80px 30px 40px;
+border-radius:20px;
 position:relative;
+bottom:-90px;
+left:50%;
+transform:translateX(-50%);
+box-shadow:0 4px 15px rgba(0,0,0,.15);
 }
-
 .restaurant-logo{
-width:100px;
-height:100px;
-background:white;
-border-radius:50%;
+width:120px;
+height:120px;
+background-image:url("img/icon.png");
+background-size:contain;
+background-repeat:no-repeat;
+background-position:center;
+position:absolute;
+top:-60px;
+left:50%;
+transform:translateX(-50%);
+}
+.restaurant-logo img{
+width:100%;
+height:100%;
+object-fit:contain;
+}
+.restaurant-title{
 display:flex;
 justify-content:center;
 align-items:center;
-font-size:50px;
-position:absolute;
-top:-50px;
-left:50%;
-transform:translateX(-50%);
-box-shadow:0 4px 12px rgba(0,0,0,.15);
-border:4px solid white;
+gap:15px;
 }
-
-.restaurant h1{
-font-size:42px;
-margin-bottom:10px;
+.restaurant-title p{
+font-size:64px;
+font-weight:700;
+margin:0;
 }
-
-.restaurant p{
+.gold{
+color:#D4AF37;
+}
+.black{
+color:#111;
+}
+.restaurant > p{
 font-size:18px;
-margin-bottom:8px;
+margin-top:10px;
 }
-
-main{
+.restaurant-details{
 display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:25px;
 }
-
-.left{
-flex:1;
+/* ===== CONTENT ===== */
+.content{
+display:flex;
+gap:20px;
 padding:20px;
 }
-
-.category{
-margin-bottom:30px;
+.left{
+flex:1;
 }
-
-.category h2{
-background:#D4213D;
-color:white;
-padding:12px;
-border-radius:8px;
+.category{
+margin-bottom:35px;
+}
+/* ===== BANNER ===== */
+.category-title{
+width:100%;
+height:70px;
+object-fit:cover;
+border-radius:10px;
 margin-bottom:20px;
 }
-
+/* ===== GERICHTE ===== */
 .card{
 display:flex;
 align-items:center;
-gap:18px;
+gap:20px;
 background:white;
-padding:16px;
+padding:18px;
 border-radius:12px;
 margin-bottom:15px;
-box-shadow:0 2px 8px rgba(0,0,0,.08);
+box-shadow:0 3px 10px rgba(0,0,0,.08);
 }
-
 .card img{
-width:90px;
-height:90px;
+width:95px;
+height:95px;
 object-fit:cover;
 border-radius:12px;
 }
 .card-info{
 flex:1;
 }
-
 .card-info h3{
-font-size:20px;
+font-size:22px;
 margin-bottom:5px;
 }
-
 .card-info p{
 font-size:15px;
 color:#666;
 }
-
 .price{
-font-size:18px;
+font-size:20px;
 font-weight:700;
 }
-
 .add-btn{
-width:40px;
-height:40px;
+width:42px;
+height:42px;
 border:none;
 border-radius:50%;
 background:#D4213D;
 color:white;
-font-size:25px;
+font-size:26px;
 cursor:pointer;
 }
-
+.add-btn:hover{
+transform:scale(1.1);
+}
+/* ===== WARENKORB ===== */
 .basket{
-width:350px;
-background:white;
-position:sticky;
-top:100px;
-height:fit-content;
+width:380px;
+height:700px;
+background:#6f6969;
+color:white;
 padding:25px;
-margin:20px;
-border-radius:15px;
-box-shadow:0 4px 12px rgba(0,0,0,.12);
+border-radius:20px;
+position:sticky;
+top:90px;
+display:flex;
+flex-direction:column;
+box-shadow:0 4px 12px rgba(0,0,0,.2);
 }
-#basketItems{
-max-height:350px;
-overflow-y:auto;
+.basket-card{
+background:white;
+color:#555;
+padding:20px;
+border-radius:20px;
+margin-bottom:15px;
+
 }
-.basket-item{
+.basket-title{
+font-size:24px;
+font-weight:700;
+margin-bottom:20px;
+}
+.basket-bottom{
 display:flex;
 justify-content:space-between;
 align-items:center;
-padding:12px 0;
-border-bottom:1px solid #eee;
+}
+.basket-actions{
+display:flex;
+align-items:center;
+gap:10px;
+}
+.basket-actions button{
+width:30px;
+height:30px;
+border:none;
+border-radius:50%;
+background:#D4213D;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+.basket-price{
+font-size:24px;
+font-weight:700;
+}
+.basket h2{
+font-size:32px;
+text-align:center;
+margin-bottom:25px;
+
+}
+#basketItems{
+flex:1;
+overflow-y:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+padding-right:5px;
+}
+.basket-item{
+background:white;
+color:#444;
+padding:18px;
+border-radius:18px;
+display:flex;
+justify-content:space-between;
+align-items:center;
 gap:10px;
 }
 .basket-name{
@@ -162,57 +254,119 @@ font-weight:700;
 .basket-controls{
 display:flex;
 align-items:center;
-gap:10px;
+gap:8px;
 }
 .basket-controls button{
-width:28px;
-height:28px;
+width:32px;
+height:32px;
 border:none;
 border-radius:50%;
 background:#D4213D;
 color:white;
+font-size:18px;
 cursor:pointer;
 }
-
 #total{
-margin-top:20px;
-font-size:28px;
-color:#D4213D;
+font-size:42px;
+font-weight:700;
+color:white;
 }
-.basket button{
+.order-btn{
+width:100%;
+height:60px;
+border:none;
+border-radius:40px;
+background:#f28a20;
+color:white;
+font-size:26px;
+font-weight:700;
+cursor:pointer;
+margin-top:20px;
+}
+/* ===== DIALOG ===== */
+dialog{
+width:400px;
+padding:30px;
+border:none;
+border-radius:20px;
+text-align:center;
+}
+::backdrop{
+background:rgba(0,0,0,.6);
+}
+dialog button{
+margin-top:20px;
+padding:12px 20px;
+border:none;
+border-radius:10px;
+background:#D4213D;
+color:white;
 cursor:pointer;
 }
-
-@media(max-width:900px){
-main{
+/* ===== FOOTER ===== */
+footer{
+height:90px;
+background:#eb741b;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:80px;
+color:white;
+font-size:18px;
+font-weight:500;
+margin-top:40px;
+}
+footer p{
+margin:0;
+cursor:pointer;
+}
+/* ===== TABLET ===== */
+@media(max-width:1000px){
+.content{
 flex-direction:column;
 }
 .basket{
-width:95%;
-margin:20px auto;
+width:100%;
 position:static;
 }
+}
+/* ===== HANDY ===== */
+@media(max-width:700px){
+.hero{
+height:280px;
+margin-bottom:180px;
+}
+.restaurant{
+padding:70px 20px 30px;
+}
+.restaurant-title{
+font-size:40px;
+}
 .card{
-flex-wrap:wrap;
+padding:14px;
+gap:12px;
 }
 .card img{
 width:75px;
 height:75px;
 }
-
 }
+/* ===== KLEINE HANDYS ===== */
 @media(max-width:500px){
 .logo{
 font-size:22px;
 }
-.restaurant h1{
-font-size:32px;
+nav{
+padding:0 15px;
+}
+.restaurant-title{
+font-size:30px;
 }
 .restaurant p{
 font-size:16px;
 }
 .card{
-padding:12px;
+flex-wrap:wrap;
 }
 .price{
 width:100%;

@@ -6,73 +6,102 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Polska Kuchnia</title>
     <link rel="stylesheet" href="style.css">
-
+    <link rel="icon" type="image/png" href="img/icon/Logo 01.png">
 </head>
 
 <body>
     <header>
         <nav>
             <div class="logo">
-                🇵🇱 Polska Kuchnia
+                <img src="img/icon/Logo 02.png" alt="Logo">
+                <span>Polska Kuchnia</span>
             </div>
-            <div>☰</div>
         </nav>
-        <div class="hero"></div>
-        <div class="restaurant">
-            <div class="restaurant-logo">
-                🥟
-            </div>
-            <h1>Polska Kuchnia</h1>
-            <p>Traditionelle polnische Küche</p>
-            <p>⭐4.8 (328 Bewertungen)</p>
-            <p>🚚 3,90 € • ⏱️ 25-40 Min</p>
-        </div>
     </header>
-
-
     <main>
-        <section class="left">
-            <div class="category">
-                <h2>🥟 Pierogi</h2>
-                <div id="pierogi"></div>
-            </div>
-
-
-            <div class="category">
-                <h2>🥩 Hauptgerichte</h2>
-                <div id="mainMeals"></div>
-            </div>
-
-
-            <div class="category">
-                <h2>🥣 Suppen</h2>
-                <div id="soups"></div>
-            </div>
-
-
-            <div class="category">
-                <h2>🍰 Dessert</h2>
-                <div id="desserts"></div>
+        <section class="hero">
+            <div class="restaurant">
+                <div class="restaurant-logo">
+                    <img src="img/icon.png" alt="Logo">
+                </div>
+                <h1 class="restaurant-title">
+                    <div class="gold">
+                        <p>Polska</p>
+                    </div>
+                    <div class="black">
+                        <p>Kuchnia</p>
+                    </div>
+                </h1>
+                <p>Traditionelle polnische Küche</p>
+                <div class="restaurant-details">
+                    <p>4.8 (328 Bewertungen)</p>
+                    <p>3,90 €</p>
+                    <p>25-40 Min</p>
+                </div>
             </div>
         </section>
-
-
-        <aside class="basket">
-            <h2>🛒 Warenkorb</h2>
-            <div id="basketItems"></div>
-            <hr>
-            <p>Lieferung: 3.90 €</p>
-            <h3 id="total">
-                0.00 €
-            </h3>
-            <button onclick="buyNow()">
-                Jetzt bestellen
-            </button>
-        </aside>
+        <div class="content">
+            <section class="left">
+                <div class="category">
+                    <img class="category-title" src="img/pierogi-banner.png" alt="Pierogi">
+                    <div id="pierogi">
+                    </div>
+                </div>
+                <div class="category">
+                    <img class="category-title" src="img/hauptgerichte-banner.png" alt="Hauptgerichte">
+                    <div id="mainMeals">
+                    </div>
+                </div>
+                <div class="category">
+                    <img class="category-title" src="img/suppen-banner.png" alt="Suppen">
+                    <div id="soups">
+                    </div>
+                </div>
+                <div class="category">
+                    <img class="category-title" src="img/dessert-banner.png" alt="Dessert">
+                    <div id="desserts">
+                    </div>
+                </div>
+            </section>
+            <div class="basket">
+                <h2>Warenkorb</h2>
+                <div id="basketItems">
+                </div>
+                <hr>
+                <div class="basket-summary">
+                    <p>
+                        Lieferung:
+                        <span>3.90 €</span>
+                    </p>
+                    <h3>
+                        Gesamt:
+                        <span id="total">0.00 €</span>
+                    </h3>
+                </div>
+                <button class="order-btn" onclick="buyNow()">
+                    Jetzt bestellen
+                </button>
+            </div>
+        </div>
     </main>
+    <footer>
+        <P>© 2025 Polska Kuchnia</P>
+        <p>Imprint</p>
+        <p>Cookie Preferences</p>
+    </footer>
+    <dialog id="orderDialog">
+        <h2>
+            Bestellung erfolgreich
+        </h2>
+        <p>
+            Vielen Dank für deine Bestellung.
+        </p>
+        <button onclick="closeDialog()">
+            Schließen
+        </button>
+    </dialog>
+    <script src="templates.js"></script>
     <script src="data.js"></script>
     <script src="script.js"></script>
-
 </body>
-
 </html>

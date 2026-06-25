@@ -41,10 +41,10 @@ category:"soup"
 },
 
 {
-name:"Gołąbki",
+name:"golabki",
 description:"Kohlrouladen mit Reis",
 price:15.90,
-image:"img/Gołąbki.png",
+image: "img/golabki.png",
 category:"main"
 },
 
